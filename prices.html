@@ -41,8 +41,6 @@
     .p-rows div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:6px}
     .p-rows div:last-child{border-bottom:0}
     .p-rows span{color:var(--muted)}
-    .p-cost{margin-top:auto;background:var(--cream);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--muted)}
-    .p-cost b{color:var(--ink)}
     .p-note{margin-top:24px;background:#fff;border:1px solid var(--line);border-right:4px solid var(--gold);border-radius:14px;padding:16px 18px;font-size:14px}
     .p-note h3{margin:0 0 8px;font-size:16px}
     .p-note ul{margin:0;padding-right:18px}
@@ -71,7 +69,7 @@
     <div class="wrap">
       <span class="eyebrow">بروزرسانی خودکار روزانه</span>
       <h1>قیمت روز صادراتی رب گوجه‌فرنگی و تن ماهی</h1>
-      <p>قیمت‌های FOB بندرعباس و CIF ام‌قصر هر بار که این صفحه باز می‌شود با نرخ دلار بازار آزاد همان روز و بهای تمام‌شده اعلامی دوباره محاسبه می‌شوند.</p>
+      <p>قیمت‌های FOB بندرعباس و CIF ام‌قصر هر بار که این صفحه باز می‌شود با نرخ دلار بازار آزاد همان روز دوباره محاسبه می‌شوند.</p>
       <div class="p-rate">
         <div class="box"><small>نرخ دلار بازار آزاد</small><b id="rateVal">در حال دریافت…</b></div>
         <div class="box"><small>زمان نرخ</small><b id="rateTime" style="font-size:15px">—</b></div>
@@ -91,7 +89,6 @@
           <li>اعتبار قیمت‌ها: ۲۴ ساعت از زمان نمایش (قیمت هر روز بازمحاسبه می‌شود).</li>
           <li>حداقل سفارش: یک کانتینر ۲۰ فوت؛ کانتینر میکس با هر سه محصول ممکن است.</li>
           <li>برچسب عربی و گواهی COSQC؛ پرداخت ۳۰٪ پیش‌پرداخت و مانده در برابر اسناد یا LC دیداری.</li>
-          <li>فرمول: قیمت پیشنهادی = (بهای تمام‌شده به تومان ÷ نرخ دلار آزاد + هزینه برچسب و اسناد) × حاشیه سود ۱۰٪؛ CIF = FOB + حمل و بیمه.</li>
         </ul>
       </div>
 
@@ -170,7 +167,6 @@
       const cards = document.getElementById('cards');
       cards.innerHTML = SETTINGS.products.map((p) => {
         const c = compute(p, rate);
-        const profitToman = p.costToman * SETTINGS.margin / (1 - SETTINGS.margin);
         return `
           <article class="p-card">
             <h2>${p.name}</h2>
@@ -179,9 +175,7 @@
             <div class="p-rows">
               <div><span>FOB بندرعباس (هر عدد)</span><b dir="ltr">$${money2(c.fob)}</b></div>
               <div><span>هر کارتن (CIF، ${faNum(p.perCarton)} عدد)</span><b dir="ltr">$${money2(c.carton)}</b></div>
-              <div><span>معادل تومانی قیمت CIF</span><b>${faMoney(c.cif * rate)} تومان</b></div>
             </div>
-            <div class="p-cost">بهای تمام‌شده: <b>${faMoney(p.costToman)} تومان</b> · حاشیه سود: <b>${faNum(Math.round(profitToman))} تومان</b> (۱۰٪)</div>
           </article>`;
       }).join('');
       cards.classList.remove('p-loading');
