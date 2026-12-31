@@ -3,6 +3,7 @@
   'use strict';
 
   var EXTRA = [
+    { n: 'گروه ساس (SAS Group)', f: '🇦🇲', c: 'ایروان، ارمنستان', r: 'واردات و خرده‌فروشی زنجیره‌ای', d: 'واردکننده و خرده‌فروش بزرگ در ارمنستان؛ رب گوجه‌فرنگی و تن ماهی در کاتالوگ محصولاتش هست. تماس واحد واردات: Edgar Margaryan، مدیر واردات و معاون COO. واتساپ و تلگرام: ‎+374 33 53 88 88.', t: ['رب گوجه‌فرنگی', 'تن ماهی', 'واردکننده'], e: 'info@sasgroup.am', p: '+374 10 55 05 05', w: 'https://sasgroup.am/en/contacts', wl: 'sasgroup.am/en/contacts', l: 'https://www.linkedin.com/in/edgarmargaryan1979' },
     { n: 'Nature Valley Foodstuff Trading LLC', f: '🇦🇪', c: 'دبی، امارات', r: 'بازرگانی و پخش عمدهٔ مواد غذایی', d: 'واردکننده و پخش‌کنندهٔ رب گوجه‌فرنگی؛ قوطی ۸۰۰ گرمی، شیشهٔ ۷۰۰ گرمی و فله (آسپتیک).', t: ['رب گوجه‌فرنگی', 'پخش عمده'], e: 'info@naturevalleyuae.com', p: '+971 4 399 1176', w: 'https://naturevalleyuae.com/contact-us', wl: 'naturevalleyuae.com' },
     { n: 'BlueScope Global Trading LLC', f: '🇦🇪', c: 'دبی، امارات', r: 'واردات، صادرات و پخش', d: 'رب گوجه‌فرنگی در بشکهٔ ۲۲۰ کیلوگرمی (آسپتیک)، قوطی ۸۰۰ گرمی و شیشه؛ واردکننده و توزیع‌کننده.', t: ['رب گوجه‌فرنگی', 'پخش عمده'], e: 'info@bluescope.ae', p: '+971 56 343 8586', w: 'https://bluescope.ae/contact', wl: 'bluescope.ae' },
     { n: 'Source International', f: '🇦🇪', c: 'دبی، امارات', r: 'واردکننده و توزیع‌کنندهٔ مواد غذایی', d: 'رب گوجه‌فرنگی کنسروی و فله برای بازارهای خلیج فارس؛ تأمین برای فودسرویس و تولیدکنندگان.', t: ['رب گوجه‌فرنگی', 'واردکننده'], e: 'info@sourceinternational.ae', p: '+971 50 664 3592', w: 'https://sourceinternational.ae/contact', wl: 'sourceinternational.ae' },
@@ -28,7 +29,7 @@
     { n: 'JF Just Foods GmbH', f: '🇩🇪', c: 'برلین، آلمان', r: 'بازرگانی و تأمین‌کننده', d: 'تأمین تن ماهی ۱۶۰ و ۱۷۰ گرمی با برند اختصاصی؛ بدون انبارداری و سفارش مستقیم از تولیدکننده.', t: ['تن ماهی', 'برند اختصاصی'], e: 'admin@justfoods.info', p: '', w: 'https://justfoods.info/en', wl: 'justfoods.info' },
     { n: 'Moulin-Ville France', f: '🇫🇷', c: 'مارسی، فرانسه', r: 'واردکننده و عمده‌فروش کنسرو ماهی', d: 'واردات کنسرو ماهی از جمله تن ماهی برای عمده‌فروشان و سوپرمارکت‌ها. ایمیل عمومی ندارد؛ با تلفن یا فرم تماس.', t: ['تن ماهی', 'واردکننده'], e: '', p: '+33 4 96 12 23 33', w: 'https://moulin-ville.fr/en/contact', wl: 'moulin-ville.fr' },
     { n: 'Delico AG', f: '🇨🇭', c: 'گوسائو، سوئیس', r: 'بازرگانی و تأمین‌کننده', d: 'تأمین تن ماهی در قوطی یا پوش با دستور پخت سفارشی.', t: ['تن ماهی', 'تأمین‌کننده'], e: 'info@delico.ch', p: '+41 71 388 86 40', w: 'https://delico.ch/en/commodity/tuna', wl: 'delico.ch' },
-    { n: 'Optimum / EKOL', f: '🇷🇺', c: 'دوموددوو، حومهٔ مسکو، روسیه', r: 'واردکننده', d: 'واردکنندهٔ تن ماهی کنسروی برند Dardanel؛ ایمیل عمومی پیدا نشد؛ شماره از دفترچهٔ نمایشگاه تجاری.', t: ['تن ماهی', 'واردکننده'], e: '', p: '+7 495 510-6311', w: 'https://www.prod-expo.ru/en/ci/ms/20020', wl: 'prod-expo.ru' },
+    { n: 'Optimum / EKOL', f: '🇷🇺', c: 'دوموددوو، حومهٔ مسکو، روسیه', r: 'واردکننده', d: 'واردکنندهٔ تن ماهی کنسروی برند Dardanel؛ ایمیل عمومی پیدا نشد؛ شماره از دفترچهٔ نمایشگاه تجاری.', t: ['تن ماهی', 'واردکننده'], e: '', p: '+7 495 510-6311', w: 'https://www.prod-expo.ru/en/ci/ms/20020', wl: 'prod-expo.ru' }
   ];
 
   function card(b) {
@@ -36,6 +37,7 @@
     if (b.e) lines += '<li><small>ایمیل</small><a dir="ltr" href="mailto:' + b.e + '">' + b.e + '</a></li>';
     if (b.p) lines += '<li><small>تلفن</small><a dir="ltr" href="tel:' + b.p.replace(/[^\d+]/g, '') + '">' + b.p + '</a></li>';
     if (b.w) lines += '<li><small>وب‌سایت</small><a dir="ltr" href="' + b.w + '" target="_blank" rel="noopener">' + b.wl + '</a></li>';
+    if (b.l) lines += '<li><small>لینکدین</small><a dir="ltr" href="' + b.l + '" target="_blank" rel="noopener">LinkedIn</a></li>';
     return '<article class="card buyer-card">' +
       '<div class="buyer-head"><span class="buyer-flag" aria-hidden="true">' + b.f + '</span>' +
       '<div><h3>' + b.n + '</h3><small>' + b.c + ' · ' + b.r + '</small></div></div>' +
@@ -49,7 +51,7 @@
     if (!grid) return;
     grid.insertAdjacentHTML('beforeend', EXTRA.map(card).join(''));
     var head = document.querySelector('#buyers .section-head p');
-    if (head) head.textContent = '۳۲ شرکت واقعی در ۱۳ کشور که تن ماهی یا رب گوجه‌فرنگی در سبد کالای آن‌ها هست. ایمیل‌ها، شماره‌ها و نشانی‌ها از وب‌سایت رسمی شرکت‌ها یا صفحه‌های عمومی کسب‌وکار گرفته شده است.';
+    if (head) head.textContent = 'بیش از ۳۰ شرکت واقعی در ۱۴ کشور که تن ماهی یا رب گوجه‌فرنگی در سبد کالای آن‌ها هست.\nایمیل‌ها، شماره‌ها و نشانی‌ها از وب‌سایت رسمی شرکت‌ها یا صفحه‌های عمومی کسب‌وکار گرفته شده است.';
     var note = document.querySelector('#buyers .buyer-note');
     if (note) note.textContent = 'ایمیل‌ها و شماره‌ها از وب‌سایت رسمی شرکت‌ها یا صفحه‌های عمومی کسب‌وکار گرفته شده‌اند؛ پیش از تماس، به‌روز بودن آن‌ها را بررسی کنید. اندازهٔ قوطی برخی خریداران ۱۸۵ گرم است؛ پیش از ارسال پیش‌فاکتور، اندازهٔ ۱۸۰ گرمی را تأیید کنید.';
   });
